@@ -12,7 +12,7 @@ https://github.com/erector/erector
 
 https://github.com/activeadmin/arbre
 
-Posts:
+Others:
 
 https://goiabada.blog/rails-components-faedd412ce19
 
@@ -24,3 +24,4 @@ https://evilmartians.com/chronicles/evil-front-part-1
 
 https://www.aomran.com/rails-view-components/
 
+https://www.youtube.com/watch?v=Yz6Jxdf9PH8
